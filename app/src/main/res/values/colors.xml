@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HidroSmart Palette -->
+    <color name="primary">#FF1B5E20</color>
+    <color name="primary_dark">#FF0D3B13</color>
+    <color name="primary_light">#FF4CAF50</color>
+    <color name="accent">#FF00BFA5</color>
+    <color name="accent_dark">#FF00897B</color>
+
+    <!-- Surfaces -->
+    <color name="background">#FFF1F8E9</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="card_ia">#FFE8F5E9</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FF1B1B1B</color>
+    <color name="text_secondary">#FF616161</color>
+    <color name="text_hint">#FF9E9E9E</color>
+
+    <!-- Status -->
+    <color name="status_ok">#FF43A047</color>
+    <color name="status_warning">#FFFFA726</color>
+    <color name="status_critical">#FFE53935</color>
+    <color name="status_info">#FF42A5F5</color>
+
+    <!-- Sensor Cards -->
+    <color name="card_temp">#FFFFF3E0</color>
+    <color name="card_humidity">#FFE3F2FD</color>
+    <color name="card_ph">#FFEDE7F6</color>
+    <color name="card_tds">#FFE0F2F1</color>
+    <color name="card_light">#FFFFFDE7</color>
+    <color name="card_water">#FFE1F5FE</color>
+
+    <!-- Legacy -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
